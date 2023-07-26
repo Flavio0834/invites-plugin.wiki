@@ -6,3 +6,5 @@ Players can say who invited them with the command `/invitedby <player>`. This co
 
 With command `/invitereward <number_of_rewards> <luckperms_group>`, Admins can set that players who invited more than x people will be added to the selected group and get all of its permissions.
 
+More details on the [commands list & permissions](https://github.com/Flavio0834/invites-plugin/wiki/Commands-list-&-permissions) page
+
